@@ -15,12 +15,12 @@ The following `Scala `code creates a CSV Spreadsheet and saves it to disk:
 
 In `Java` the equivalent code is:
 
-	Spreadsheet.getInstance().initCsvSpreadsheet("DataName", "path/to/dir");
+        Spreadsheet.getInstance().initCsvSpreadsheet("DataName", "path/to/dir");
         HashMap <Integer,String> toPrint = new HashMap<>();
-	toPrint.put(3, "a");
-	toPrint.put(6, "d");
-	int uid = 0;
-	Iterator<Integer> itr = toPrint.keySet().iterator(); 
+        toPrint.put(3, "a");
+        toPrint.put(6, "d");
+        int uid = 0;
+        Iterator<Integer> itr = toPrint.keySet().iterator(); 
 	while (itr.hasNext())
 	{
 	    Integer key = itr.next();
