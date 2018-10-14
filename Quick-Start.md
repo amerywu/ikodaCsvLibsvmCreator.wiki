@@ -1,7 +1,8 @@
 The following `Scala `code creates a CSV Spreadsheet and saves it to disk:
 
 
-      Spreadsheet.getInstance().initCsvSpreadsheet("DataName", outputDir)
+      val toPrint=Seq((3,"a"),(5,"c"))
+      Spreadsheet.getInstance().initCsvSpreadsheet("DataName", "path/to/dir")
       var uid = 0
       toPrint.foreach {
         e =>
