@@ -28,3 +28,5 @@ Then, when adding data, the target column will be identified. Humanly friendly S
 
       Spreadsheet.getInstance().getCsvSpreadSheet("DataName")
                                        .addCell(uid, "TargetColumn", "2WheeledVehicles")
+
+In the code above, the row specified by uid is assigned the label/target "2WheeledVehicles". If this is the first entry for that category, a numeric value is assigned as well.
