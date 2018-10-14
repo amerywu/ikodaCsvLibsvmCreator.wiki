@@ -11,11 +11,12 @@ The above code loads the LIBSVM data and also the maps that assign human friendl
 
 To merge two LIBSVM files, load both and then merge one into the other.
 
-        Spreadsheet.getInstance().initLibsvm2("myDataName", "targetName",  "\path");
-	Spreadsheet.getInstance().getLibSvmProcessor("myDataName").loadLibsvm("filename");
+      Spreadsheet.getInstance().initLibsvm2("myDataName", "targetName",  "\path");
+      Spreadsheet.getInstance().getLibSvmProcessor("myDataName").loadLibsvm("filename");
 			
-        Spreadsheet.getInstance().initLibsvm2("myOtherData", "targetName",  "\path");
-	Spreadsheet.getInstance().getLibSvmProcessor("_part1").loadLibsvm("_part1");
+      Spreadsheet.getInstance().initLibsvm2("myOtherData", "targetName",  "\path");
+      Spreadsheet.getInstance().getLibSvmProcessor("_part1").loadLibsvm("_part1");
 			 
-         Spreadsheet.getInstance().getLibSvmProcessor("myDataName").mergeIntoLibsvm
+      Spreadsheet.getInstance().getLibSvmProcessor("myDataName").mergeIntoLibsvm
                                            (Spreadsheet.getInstance().getLibSvmProcessor("myOtherData"));
+
