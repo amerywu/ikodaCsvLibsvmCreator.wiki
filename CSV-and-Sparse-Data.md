@@ -26,4 +26,5 @@ Or it can be set subsequently:
 
 Then, when adding data, the target column will be identified. Humanly friendly String names are allowed. `ikodaCSvLibsvmCreator ` automatically assigns a numeric value for the target and maintains a map from the String name to its numeric value.
 
-      Spreadsheet.getInstance().getCsvSpreadSheet("DataName").addCell(uid, "TargetColumn", "2WheeledVehicles")
+      Spreadsheet.getInstance().getCsvSpreadSheet("DataName")
+                                       .addCell(uid, "TargetColumn", "2WheeledVehicles")
