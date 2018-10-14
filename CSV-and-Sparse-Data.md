@@ -12,14 +12,18 @@ However, the _column values_ must be of type Integer, Long or Double.
 It is possible to maintain columns in a dataset that cannot be saved as LIBSVM.
 
       String[] columnsToIgnore = {"col3", "col6"}
-      Spreadsheet.getInstance().getLibSvmProcessor("dataname").printLibSvmFinal
+      Spreadsheet.getInstance().getLibSvmProcessor("DataName").printLibSvmFinal
                                                                (bywhat, columnsToIgnore);
 
 #### Target/Label for Libsvm
 The target/label/category column name for a LIBSVM file can be set when `ikodaCSvLibsvmCreator ` is instantiated. 
 
-      Spreadsheet.getInstance().initLibsvm("dataname", TALog.getLogger(), "TargetColumn", "/path");
+      Spreadsheet.getInstance().initLibsvm("DataName", TALog.getLogger(), "TargetColumn", "/path");
 
 Or it can be set subsequently:
 
-       Spreadsheet.getInstance().getLibSvmProcessor("dataname").setTargetColumnName("TargetColumn");
+       Spreadsheet.getInstance().getLibSvmProcessor("DataName").setTargetColumnName("TargetColumn");
+
+Then, when adding data, the target column will be identified. Humanly friendly String names are allowed. `ikodaCSvLibsvmCreator ` automatically assigns a numeric value for the target and maintains a map from the String name to its numeric value.
+
+      Spreadsheet.getInstance().getCsvSpreadSheet("DataName").addCell(uid, "TargetColumn", "2WheeledVehicles")
