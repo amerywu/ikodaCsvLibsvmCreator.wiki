@@ -36,9 +36,11 @@ In `Java` the equivalent code is:
 `Spreadsheet`is a singleton. It maintains multiple dataset instances, each specified by its user defined name. 
 
 Hence:
+
 `Spreadsheet.getInstance().initCsvSpreadsheet("DataOne", "path/to/dir");`
 `Spreadsheet.getInstance().initCsvSpreadsheet("DataTwo", "path/to/dir");`
-will hold distinct datasets that can receive distinct data into two separate sets.
+
+* The above will create two distinct datasets that can receive distinct data into two separate sets.
 
 `addCell(uid, "col1", key)`
 * The row is determined by the uid. 
