@@ -9,11 +9,13 @@ If printing to LIBSVM, the _column names_ can be String type. `ikodaCSvLibsvmCre
 However, the _column values_ must be of type Integer, Long or Double.
 
 #### Mixing LIBSVM data with other data types
-It is possible to maintain columns in a dataset that cannot be saved as LIBSVM.
+It is possible to maintain columns in a dataset that cannot be saved as LIBSVM. Exclude these columns when saving as LIBSVM. 
 
       String[] columnsToIgnore = {"col3", "col6"}
       Spreadsheet.getInstance().getLibSvmProcessor("DataName").printLibSvmFinal
                                                                (bywhat, columnsToIgnore);
+
+Conversely, you can also exclude columns when saving as CSV. One data set can thus be saved as part LIBSVM and part CSV
 
 #### Target/Label for Libsvm
 The target/label/category column name for a LIBSVM file can be set when `ikodaCSvLibsvmCreator ` is instantiated. 
@@ -30,3 +32,6 @@ Then, when adding data, the target column will be identified. Humanly friendly S
                                        .addCell(uid, "TargetColumn", "2WheeledVehicles")
 
 In the code above, the row specified by uid is assigned the label/target "2WheeledVehicles". If this is the first entry for that category, a numeric value is assigned as well.
+
+#### Streaming
+Both LIBSVM and CSV format data can be streamed to Spark. See the section on streaming for more details.
