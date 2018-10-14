@@ -1,14 +1,14 @@
 The data entered into `ikodaCSvLibsvmCreator ` may be dense or sparse. Only active cells are in memory. Empty cells do not exist.
 
-#### Data Types: CSV
+### Data Types: CSV
 All data is stored as type String. If printing to CSV, columns can be any combination of numeric, Date, and String types. 
 
-#### Data Types: LIBSVM
+### Data Types: LIBSVM
 If printing to LIBSVM, the _column names_ can be String type. `ikodaCSvLibsvmCreator ` will automatically assign a numeric index to the column and generate a map of String -> Integer to connect the String column name with its index. 
 
 However, the _column values_ must be of type Integer, Long or Double.
 
-#### Mixing LIBSVM data with other data types
+### Mixing LIBSVM data with other data types
 It is possible to maintain columns in a dataset that cannot be saved as LIBSVM. Exclude these columns when saving as LIBSVM. 
 
       String[] columnsToIgnore = {"col3", "col6"}
@@ -17,7 +17,7 @@ It is possible to maintain columns in a dataset that cannot be saved as LIBSVM. 
 
 Conversely, you can also exclude columns when saving as CSV. One data set can thus be saved as part LIBSVM and part CSV
 
-#### Target/Label for Libsvm
+### Target/Label for Libsvm
 The target/label/category column name for a LIBSVM file can be set when `ikodaCSvLibsvmCreator ` is instantiated. 
 
       Spreadsheet.getInstance().initLibsvm("DataName", TALog.getLogger(), "TargetColumn", "/path");
@@ -33,5 +33,5 @@ Then, when adding data, the target column will be identified. Humanly friendly S
 
 In the code above, the row specified by uid is assigned the label/target "2WheeledVehicles". If this is the first entry for that category, a numeric value is assigned as well.
 
-#### Streaming
+### Streaming
 Both LIBSVM and CSV format data can be streamed to Spark. See the section on streaming for more details.
