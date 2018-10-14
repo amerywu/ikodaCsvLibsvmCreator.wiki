@@ -21,15 +21,15 @@ In `Java` the equivalent code is:
         toPrint.put(6, "d");
         int uid = 0;
         Iterator<Integer> itr = toPrint.keySet().iterator(); 
-	while (itr.hasNext())
-	{
-	    Integer key = itr.next();
-	    Spreadsheet.getInstance().getCsvSpreadSheet("DataName").addCell(uid, "col1", key);
-	    Spreadsheet.getInstance().getCsvSpreadSheet("DataName").addCell(uid, "col2", key*3);
-	    Spreadsheet.getInstance().getCsvSpreadSheet("DataName").addCell(uid, "col3", toPrint.get(key));
-	    uid = uid + 1
-	}
+        while (itr.hasNext())
+        {
+            Integer key = itr.next();
+            Spreadsheet.getInstance().getCsvSpreadSheet("DataName").addCell(uid, "col1", key);
+            Spreadsheet.getInstance().getCsvSpreadSheet("DataName").addCell(uid, "col2", key*3);
+            Spreadsheet.getInstance().getCsvSpreadSheet("DataName").addCell(uid, "col3", toPrint.get(key));
+            uid = uid + 1
+        }
 		  
-	Spreadsheet.getInstance().getCsvSpreadSheet("DataName").printCsvOverwrite();
+        Spreadsheet.getInstance().getCsvSpreadSheet("DataName").printCsvOverwrite();
 
 ###  Important Notes:
