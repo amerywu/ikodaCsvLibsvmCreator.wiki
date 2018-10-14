@@ -1,3 +1,3 @@
-[[Quick Start]]
+1. [[Quick Start]]
 
-[[CSV and Sparse Data]]
+2. [[CSV and Sparse Data]]
