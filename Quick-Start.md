@@ -33,16 +33,17 @@ In `Java` the equivalent code is:
         Spreadsheet.getInstance().getCsvSpreadSheet("DataName").printCsvOverwrite();
 
 ###  Important Notes:
-`Spreadsheet`is a Singleton. It maintains multiple dataset instances, each specified by its user defined name. 
+`Spreadsheet`is a singleton. It maintains multiple dataset instances, each specified by its user defined name. 
+
 Hence:
 `Spreadsheet.getInstance().initCsvSpreadsheet("DataOne", "path/to/dir");`
 `Spreadsheet.getInstance().initCsvSpreadsheet("DataTwo", "path/to/dir");`
 will hold distinct datasets that can receive distinct data into two separate sets.
 
 `addCell(uid, "col1", key)`
-The row is determined by the uid. 
-The column name will be created if it does not exist. Columns can be added on the fly. There is no limit to the number of columns that can be created.
-The cell value is stored as a String (but can be entered as a String or numeric type).
+* The row is determined by the uid. 
+* The column name will be created if it does not exist. Columns can be added on the fly. There is no limit to the number of columns that can be created.
+* The cell value is stored as a String (but can be entered as a String or numeric type).
 
 `Spreadsheet.getInstance().getCsvSpreadSheet("DataName").printCsvOverwrite();`
- Here any pre-existing file willbe overwritten. If columns have not changed it is also possible to append to an existing file.
+*  Here any pre-existing file willbe overwritten. If columns have not changed it is also possible to append to an existing file.
