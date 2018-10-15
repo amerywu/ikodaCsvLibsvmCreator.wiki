@@ -1,9 +1,9 @@
 The data entered into `ikodaCSvLibsvmCreator ` may be dense or sparse. Only active cells are in memory. Empty cells do not exist.
 
-### Data Types: CSV
+### Data Formats: CSV
 All data is stored as type String. If printing to CSV, columns can be any combination of numeric, Date, and String types. 
 
-### Data Types: LIBSVM
+### Data Formats: LIBSVM
 If printing to LIBSVM, the _column names_ can be String type. `ikodaCSvLibsvmCreator ` will automatically assign a numeric index to the column and generate a map of String -> Integer to connect the String column name with its index. 
 
 However, the _column values_ must be of type Integer, Long or Double.
