@@ -10,8 +10,11 @@ Before streaming set the port and IP address of the local machine.
 The  [ikodaML](https://github.com/amerywu/ikodaML) app on Spark receives the data and saves it to Hadoop. If the data will be stored on Cassandra, add a keyspace name and keyspace UUID  to your dataset _before _streaming. [ikodaML](https://github.com/amerywu/ikodaML)  will then pick up the data from Hadoop and persist to Cassandra.
 
       Spreadsheet.getInstance().getLibSvmProcessor("myData").setKeyspaceName("mykeyspace");
-      Spreadsheet.getInstance().getLibSvmProcessor(bywhat).setKeyspaceUUID("341fa8ca-380a-4085-8021-2d6745f3ff6b");
+      Spreadsheet.getInstance().getLibSvmProcessor("myData").setKeyspaceUUID("341fa8ca-380a-4085-8021-2d6745f3ff6b");
 
+Finally, notify Spark of your existence:
+     
+      Spreadsheet.getInstance().getLibSvmProcessor("myData").sparkStreamInit("212,12,56,87",8081);
 
 ### Streaming LIBSVM
 
