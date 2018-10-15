@@ -16,7 +16,7 @@ Finally, notify Spark of your existence:
      
       Spreadsheet.getInstance().getLibSvmProcessor("myData").sparkStreamInit("212,12,56,87",8081);
 
-Setup is performed once per instance of `ikodaCsvLibsvmCreator`. Multiple instances can Stream to Spark from the same JVM. However, it is recommended that the Streaming is coordinated so that multiple instances are not streaming synchronously. The purpose of `ikodaCsvLibsvmCreator` is to accumulate data and then stream the data as intermittent batches. 
+Setup is performed once per instance of `ikodaCsvLibsvmCreator`. Multiple instances can stream to Spark from the same JVM. However, it is recommended that the Streaming is coordinated so that multiple instances are not streaming synchronously. Unless they are streaming to different instances of [ikodaML](https://github.com/amerywu/ikodaML). The purpose of `ikodaCsvLibsvmCreator` is to accumulate data and then stream the data in intermittent batches. 
 
 ### Streaming LIBSVM
 
