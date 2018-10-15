@@ -6,4 +6,4 @@
 
 * [[Loading and Merging LIBSVM]]
 
-* [[Steaming to Spark]]
+* [[Streaming to Spark]]
