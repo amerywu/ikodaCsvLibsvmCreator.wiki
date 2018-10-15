@@ -25,6 +25,8 @@ Finally, notify Spark of your existence:
 
 The `sparkStreamRunLibsvm ` method is a blocking method. `ikodaCsvLibsvmCreator` will connect to Spark, pass metadata about the dataset, and then send three streams, one for the LIBSVM data and one for each map. 
 
+      Setup is performed once per instance of `ikodaCsvLibsvmCreator`. Multiple instances can Stream to Spark from the same JVM. However, it is recommended that the Streaming is coordinated so that multiple instances are not streaming synchronously. The purpose of `ikodaCsvLibsvmCreator` is to accumulate data and then stream the data as intermittent batches. 
+
 ### Streaming CSV
 This streams data in dense, CSV format.
 
