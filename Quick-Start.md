@@ -48,4 +48,4 @@ Hence:
 * The cell value is stored as a String (but can be entered as a String or numeric type).
 
 `Spreadsheet.getInstance().getCsvSpreadSheet("DataName").printCsvOverwrite();`
-*  Here any pre-existing file willbe overwritten. If columns have not changed it is also possible to append to an existing file.
+*  Here any pre-existing file will be overwritten. If columns have not changed it is also possible to append to an existing file.
