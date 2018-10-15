@@ -22,3 +22,9 @@ The  [ikodaML](https://github.com/amerywu/ikodaML) app on Spark receives the dat
 
 The `sparkStreamRunLibsvm ` method is a blocking method. `ikodaCsvLibsvmCreator` will connect to Spark, pass metadata about the dataset, and then send three streams, one for the LIBSVM data and one for each map. 
 
+### Streaming CSV
+This streams data in dense, CSV format.
+
+      String includedCols = {"col3", "col9"}
+      response = Spreadsheet.getInstance().getLibSvmProcessor("myData").sparkStreamRun(
+						"dataNameExpectedBySpark", "192.168.0.12", "8765", includedCols);
