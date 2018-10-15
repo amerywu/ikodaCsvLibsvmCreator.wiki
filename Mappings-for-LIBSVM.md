@@ -1,4 +1,4 @@
-LIBSVM data output from `ikodaCsvLibsvmCreator `  works closely with the [ikodaSparse](https://github.com/amerywu/ikodaSparse)package, which in turn works with Spark's ML packages.
+LIBSVM data output from `ikodaCsvLibsvmCreator `  works closely with the [ikodaSparse](https://github.com/amerywu/ikodaSparse) package, which in turn works with Spark's ML packages.
 
 `ikodaCsvLibsvmCreator ` LIBSVM data is saved to three files.
 
