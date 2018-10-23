@@ -31,7 +31,7 @@ Then, when adding data, the target column will be identified. Human friendly Str
       Spreadsheet.getInstance().getCsvSpreadSheet("DataName")
                                        .addCell(uid, "TargetColumn", "2WheeledVehicles")
 
-In the code above, the row specified by uid is assigned the label/target "2WheeledVehicles". If this is the first entry for that category, a numeric value is assigned as well.
+In the code above, the row specified by uid is assigned the label/target "2WheeledVehicles". If this is the first entry for that category, a numeric value is generated for the label.
 
 ### Streaming
 Both LIBSVM and CSV format data can be streamed to Spark. See the section on streaming for more details.
